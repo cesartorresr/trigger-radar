@@ -1,0 +1,13 @@
+{
+  "name": "trigger-radar",
+  "version": "1.0.0",
+  "description": "Find the dated fact that makes a cold message worth answering. Free trade-press trigger monitor, no API key.",
+  "type": "module",
+  "bin": { "trigger-radar": "./radar.mjs" },
+  "main": "radar.mjs",
+  "scripts": { "sweep": "node radar.mjs --days 30" },
+  "keywords": ["prospecting", "sales", "outbound", "rss", "google-news", "trigger-events", "b2b"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["radar.mjs", "targets.example.json", "README.md", "LICENSE"]
+}
