@@ -1,5 +1,8 @@
 node_modules/
 targets.json
 triggers.md
+triggers.csv
+triggers.json
 .radar-seen.json
 .DS_Store
+out/

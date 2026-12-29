@@ -1,7 +1,9 @@
 {
-  "region": "\\b(latin ?america|latinoam[eé]rica|latam|caribbean|m[eé]xico|colombia|brasil|brazil|per[uú]|chile|argentina|panam[aá]|costa rica|americas|miami)\\b",
+  "coverage": "latam",
 
-  "sector": "\\b(security|seguridad|surveillance|network|red(es)?|infrastructure|infraestructura|technolog|tecnolog|channel|canal|distributor|distribuidor)\\b",
+  "region": "(?<![\\p{L}\\p{N}_])(?:latin ?america|latinoam[eé]rica|latam|m[eé]xico|colombia|brasil|brazil|per[uú]|chile|argentina|panam[aá]|costa rica|americas|miami)(?![\\p{L}\\p{N}_])",
+
+  "sector": "\\b(security|seguridad|segurança|surveillance|network|red(es)?|infrastructure|infraestructura|technolog|tecnolog|channel|canal|distributor|distribuidor)\\b",
 
   "doNotContact": ["A Paying Customer Inc", "A Live Deal Ltd"],
 

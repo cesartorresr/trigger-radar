@@ -5,9 +5,20 @@
   "type": "module",
   "bin": { "trigger-radar": "./radar.mjs" },
   "main": "radar.mjs",
-  "scripts": { "sweep": "node radar.mjs --days 30" },
-  "keywords": ["prospecting", "sales", "outbound", "rss", "google-news", "trigger-events", "b2b"],
+  "scripts": {
+    "sweep": "node radar.mjs --days 30",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": ["prospecting", "sales", "outbound", "rss", "google-news", "trigger-events", "b2b", "latam"],
   "license": "MIT",
   "engines": { "node": ">=18" },
-  "files": ["radar.mjs", "targets.example.json", "README.md", "LICENSE"]
+  "files": [
+    "radar.mjs",
+    "lib/",
+    "targets.example.json",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md"
+  ]
 }
