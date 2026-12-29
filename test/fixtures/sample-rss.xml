@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rss version="2.0">
+  <channel>
+    <title>"Cisco" when:30d - Google Noticias</title>
+    <item>
+      <title>Cisco nombra a Abel Diego Rodríguez como Director General en México - Infochannel</title>
+      <link>https://news.google.com/rss/articles/example-cisco-mx</link>
+      <pubDate>Thu, 17 Dec 2026 23:59:20 GMT</pubDate>
+      <description>&lt;a href="https://example.com"&gt;Cisco nombra a Abel Diego Rodríguez como Director General en México&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color="#6f6f6f"&gt;Infochannel&lt;/font&gt;</description>
+      <source url="https://infochannel.info">Infochannel</source>
+    </item>
+    <item>
+      <title><![CDATA[Axis Communications nomeia nova diretora para o Brasil]]></title>
+      <link>https://news.google.com/rss/articles/example-axis-br</link>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Axis Communications nomeia nova diretora de vendas para o Brasil e amplia o canal.</description>
+      <source url="https://example.br">Revista Segurança</source>
+    </item>
+    <item>
+      <title>Precio de las acciones, noticias, cotización e historial de Cisco Systems - Yahoo Finanzas</title>
+      <link>https://news.google.com/rss/articles/example-noise</link>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Cotización de CSCO.</description>
+      <source url="https://finance.yahoo.com">Yahoo Finanzas</source>
+    </item>
+  </channel>
+</rss>
